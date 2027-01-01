@@ -1,9 +1,7 @@
 # OrangeFox build variables for Meta Quest 3S (panther)
 export FOX_BUILD_DEVICE=panther
 export FOX_MAINTAINER_PATCH_VERSION=1
-export FOX_VANILLA_BUILD=1
 export OF_DISABLE_MIUI_SPECIFIC_FEATURES=1
-export OF_AB_DEVICE=1
 export FOX_AB_DEVICE=1
 export FOX_VIRTUAL_AB_DEVICE=1
 export OF_USE_LZ4_COMPRESSION=1
