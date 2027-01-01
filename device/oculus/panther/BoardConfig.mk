@@ -26,7 +26,7 @@ BOARD_KERNEL_IMAGE_NAME := Image
 BOARD_RAMDISK_OFFSET := 0x00000630
 BOARD_TAGS_OFFSET := 0x00000100
 BOARD_DTB_OFFSET := 0x01f00000
-BOARD_MKBOOTIMG_ARGS := --header_version 4
+BOARD_MKBOOTIMG_ARGS := --header_version 4 --kernel_offset 0x000740e0 --ramdisk_offset 0x00000630 --tags_offset 0x00000100
 
 # Recovery ramdisk-only? No: panther has no dedicated recovery partition.
 # OrangeFox recovery.img goes to boot_a; vendor_boot_a stays stock.
