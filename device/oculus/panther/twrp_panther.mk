@@ -15,6 +15,9 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/root/system/etc/init/hw/init.rc:root/system/etc/init/hw/init.rc \
     $(LOCAL_PATH)/recovery/root/init.recovery.usb.rc:root/init.recovery.usb.rc
 
+# Use Quest stock USB/init handling (no AOSP android_usb default)
+TW_EXCLUDE_DEFAULT_USB_INIT := true
+
 # init.rc imports /init.recovery.logd.rc unconditionally
 TWRP_INCLUDE_LOGCAT := true
 TARGET_USES_LOGD := true
