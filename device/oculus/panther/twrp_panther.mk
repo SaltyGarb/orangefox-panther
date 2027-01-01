@@ -14,6 +14,7 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     recovery \
+    adbd.recovery \
     e2fsdroid \
     fsck.f2fs \
     fsck.erofs
