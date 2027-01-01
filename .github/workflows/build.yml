@@ -44,7 +44,6 @@ jobs:
       - name: Build recoveryimage
         working-directory: /home/runner/fox_14.1
         env:
-          ALLOW_MISSING_DEPENDENCIES: "true"
           LC_ALL: "C"
           FOX_BUILD_DEVICE: "panther"
           GOMAXPROCS: "2"

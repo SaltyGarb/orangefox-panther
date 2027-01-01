@@ -83,5 +83,3 @@ TARGET_USES_MKE2FS := true
 BOARD_USES_UFS := true
 
 # SePolicy: recovery/root/sepolicy is auto-copied into the ramdisk by AOSP.
-# Build flags
-ALLOW_MISSING_DEPENDENCIES := true
