@@ -63,7 +63,6 @@ TW_NO_SCREEN_BLANK := true
 TW_MAX_BRIGHTNESS := 127
 
 # Recovery fstab & init
-TARGET_RECOVERY_FSTAB := $(LOCAL_PATH)/recovery/root/system/etc/recovery.fstab
 BOARD_RECOVERY_IMAGE_PREPARE := $(LOCAL_PATH)/recovery/prepare.sh
 
 # Encryption / decryption: AIDL KeyMint (Android 14 / VNDK 34)
