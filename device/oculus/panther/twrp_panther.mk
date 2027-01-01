@@ -13,7 +13,8 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc \
     $(LOCAL_PATH)/recovery/root/system/etc/prop.default:root/prop.default \
     $(LOCAL_PATH)/recovery/root/system/etc/init/hw/init.rc:root/system/etc/init/hw/init.rc \
-    $(LOCAL_PATH)/recovery/root/init.recovery.usb.rc:root/init.recovery.usb.rc
+    $(LOCAL_PATH)/recovery/root/init.recovery.usb.rc:root/init.recovery.usb.rc \
+    $(LOCAL_PATH)/recovery/root/first_stage_ramdisk/fstab.panther:root/first_stage_ramdisk/fstab.panther
 
 # Use Quest stock USB/init handling (no AOSP android_usb default)
 TW_EXCLUDE_DEFAULT_USB_INIT := true
