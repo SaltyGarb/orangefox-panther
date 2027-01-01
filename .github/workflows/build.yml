@@ -47,10 +47,13 @@ jobs:
           ALLOW_MISSING_DEPENDENCIES: "true"
           LC_ALL: "C"
           FOX_BUILD_DEVICE: "panther"
+          GOMAXPROCS: "2"
+          SOONG_JAVAC_HEAP_SIZE: "2G"
+          CCACHE_DISABLE: "1"
         run: |
           source build/envsetup.sh
           lunch twrp_panther-ap2a-eng
-          mka recoveryimage -j2
+          mka recoveryimage -j1
 
       - name: Upload recovery image
         if: always()
