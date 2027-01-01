@@ -1,0 +1,26 @@
+# init.panther.rc — recovery USB/display bring-up (from stock init.recovery.panther.rc)
+import /init.recovery.device.rc
+
+on early-init
+    wait /dev/block/platform/soc/${ro.boot.bootdevice}
+    symlink /dev/block/platform/soc/${ro.boot.bootdevice} /dev/block/bootdevice
+
+    mount_all /first_stage_ramdisk/fstab.persist --early
+    mount_all /first_stage_ramdisk/fstab.recovery --early
+
+on init
+    write /sys/class/backlight/panel0-backlight/brightness 127
+    write /sys/kernel/boot_adsp/boot 1
+    write /config/usb_gadget/g1/bcdUSB 0x0200
+    setprop sys.usb.configfs 1
+
+on boot
+    write /sys/class/leds/red/brightness 20
+    write /sys/class/leds/green/brightness 0
+    write /sys/class/leds/blue/brightness 150
+
+on property:ro.boot.usbcontroller=*
+    setprop sys.usb.controller ${ro.boot.usbcontroller}
+    wait /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode
+    write /sys/bus/platform/devices/${ro.boot.usb.dwc3_msm:-a600000.ssusb}/mode peripheral
+    wait /sys/class/udc/${ro.boot.usbcontroller} 1
