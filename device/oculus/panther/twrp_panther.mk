@@ -12,7 +12,12 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/kernel:kernel \
     $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc
 
+# init.rc imports /init.recovery.logd.rc unconditionally
+TWRP_INCLUDE_LOGCAT := true
+TARGET_USES_LOGD := true
+
 PRODUCT_PACKAGES += \
+    logd.recovery \
     recovery \
     adbd.recovery \
     init.recovery.logd.rc \
