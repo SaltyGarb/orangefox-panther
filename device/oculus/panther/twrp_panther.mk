@@ -15,6 +15,9 @@ PRODUCT_COPY_FILES += \
 PRODUCT_PACKAGES += \
     recovery \
     adbd.recovery \
+    init.recovery.logd.rc \
+    init.recovery.mksh.rc \
+    ld.config.recovery.txt \
     e2fsdroid \
     fsck.f2fs \
     fsck.erofs
