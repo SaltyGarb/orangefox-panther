@@ -8,6 +8,9 @@ PRODUCT_MANUFACTURER := Oculus
 PRODUCT_BRAND := oculus
 PRODUCT_CHARACTERISTICS := nosdcard
 
+PRODUCT_COPY_FILES += \
+    $(LOCAL_PATH)/recovery/kernel:kernel
+
 PRODUCT_PACKAGES += \
     twrp \
     e2fsdroid \
