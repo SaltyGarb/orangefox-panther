@@ -13,7 +13,7 @@ PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc
 
 PRODUCT_PACKAGES += \
-    twrp \
+    recovery \
     e2fsdroid \
     fsck.f2fs \
     fsck.erofs

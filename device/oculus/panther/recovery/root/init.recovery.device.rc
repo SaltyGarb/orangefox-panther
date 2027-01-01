@@ -1,0 +1,2 @@
+on init
+    write /sys/devices/platform/vendor/vendor:l14b_userspace_consumer/state 0
