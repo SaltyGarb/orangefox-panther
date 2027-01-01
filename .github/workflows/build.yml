@@ -2,8 +2,6 @@ name: Build OrangeFox for Quest 3S (panther)
 
 on:
   workflow_dispatch:
-  push:
-    branches: [ main ]
 
 jobs:
   build:
