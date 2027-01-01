@@ -8,11 +8,6 @@ PRODUCT_MANUFACTURER := Oculus
 PRODUCT_BRAND := oculus
 PRODUCT_CHARACTERISTICS := nosdcard
 
-PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc \
-    $(LOCAL_PATH)/recovery/root/system/etc/recovery.fstab:recovery/root/system/etc/recovery.fstab \
-    $(LOCAL_PATH)/recovery/root/vendor/etc/init/hw/init.panther.rc:recovery/root/vendor/etc/init/hw/init.panther.rc
-
 PRODUCT_PACKAGES += \
     twrp \
     e2fsdroid \
