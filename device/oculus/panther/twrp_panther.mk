@@ -15,7 +15,6 @@ PRODUCT_COPY_FILES += \
 
 PRODUCT_PACKAGES += \
     twrp \
-    adbd \
     e2fsdroid \
     fsck.f2fs \
     fsck.erofs
