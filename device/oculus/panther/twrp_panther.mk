@@ -9,7 +9,8 @@ PRODUCT_BRAND := oculus
 PRODUCT_CHARACTERISTICS := nosdcard
 
 PRODUCT_COPY_FILES += \
-    $(LOCAL_PATH)/recovery/kernel:kernel
+    $(LOCAL_PATH)/recovery/kernel:kernel \
+    $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc
 
 PRODUCT_PACKAGES += \
     twrp \
