@@ -10,7 +10,8 @@ PRODUCT_CHARACTERISTICS := nosdcard
 
 PRODUCT_COPY_FILES += \
     $(LOCAL_PATH)/recovery/kernel:kernel \
-    $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc
+    $(LOCAL_PATH)/recovery/root/init.recovery.panther.rc:root/init.recovery.panther.rc \
+    $(LOCAL_PATH)/recovery/root/system/etc/prop.default:root/prop.default
 
 # init.rc imports /init.recovery.logd.rc unconditionally
 TWRP_INCLUDE_LOGCAT := true
